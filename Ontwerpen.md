@@ -8,6 +8,10 @@ Idee-schetsen
 
 Breakdownschets
 
+![IMG_1106](https://user-images.githubusercontent.com/112856020/213803494-18fd7df7-0dfb-4c0b-af0f-6af0a06394d1.jpeg)
+![IMG_1107](https://user-images.githubusercontent.com/112856020/213803498-4aa7e550-ea83-4db7-8ea4-5f362341ce36.jpg)
+
+
 
 Wireframe
 
