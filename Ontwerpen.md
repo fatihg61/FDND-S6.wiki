@@ -1,7 +1,12 @@
 # Ontwerpen
 
+Idee-schetsen
 
-het maken van idee-schetsen wireframes en wireflows tekenen, labels bepalen, responsive layout uitwerken, breakpoints bepalen en breakdowns maken voor onderzoek naar semantische HTML elementen die je nodig hebt, hoe je de layout in CSS zou kunnen maken en welke JS en CSS je nodig hebt voor interacties en animaties.
+![IMG_1104](https://user-images.githubusercontent.com/112856020/213797851-49ff2fa4-f1a5-4b24-9f18-942c51dd1af3.jpg)
+![IMG_1103](https://user-images.githubusercontent.com/112856020/213797856-64567af1-9dac-4c5c-84ef-550e440b0e16.jpg)
+![IMG_1105](https://user-images.githubusercontent.com/112856020/213797860-ae606f6a-5f50-4c1e-ae0e-e81b0759e4a8.jpg)
+
+Breakdownschets
 
 
 Wireframe
