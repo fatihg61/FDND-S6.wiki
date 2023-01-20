@@ -12,6 +12,7 @@ Er is ook qua bestaande inventaris alleen social media kanalen met foto's.
 
 
 Planning en todo lijst
+
 ![image](https://user-images.githubusercontent.com/112856020/213680832-c3f6c94c-b349-4d52-8899-1c67d2f57b52.png)
 
 We gaan gebruik maken van zo veel mogelijk van wat we geleerd hebben bij de voorgaande sprints om zo voor Ill Customs een pracht site te kunnen maken!
