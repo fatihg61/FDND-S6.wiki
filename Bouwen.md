@@ -1,1 +1,5 @@
-w
+# Bouwen
+In de bouwfase realiseer je de beslissingen uit de ontwerpfase.
+
+Bijvoorbeeld: toepassen van HTML, CSS en JS, werken volgens conventies en best practices, toegankelijke code schrijven en mobile first toepassen.
+
